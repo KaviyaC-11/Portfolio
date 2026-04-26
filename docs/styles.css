@@ -632,11 +632,13 @@ ul { list-style: none; }
     flex-direction: column;
     gap: 12px;
     align-items: flex-start; /* THIS stops stretching */
-  }
-
+             }
   .resume .btn {
     width: auto;
   }
+   .resume a[download] {
+    display: none;
+   }
 }
 
 /* =============================================
