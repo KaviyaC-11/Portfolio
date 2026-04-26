@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kaviya C — Backend Developer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">KC</div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero"    class="nav-link" data-section="hero">Home</a></li>
+      <li><a href="#about"   class="nav-link" data-section="about">About</a></li>
+      <li><a href="#skills"  class="nav-link" data-section="skills">Skills</a></li>
+      <li><a href="#projects"class="nav-link" data-section="projects">Projects</a></li>
+      <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+   
+  <section class="hero" id="hero">
+    <div class="hero-bg-orb orb-1"></div>
+    <div class="hero-bg-orb orb-2"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">Hello, I'm</p>
+      <h1 class="hero-name reveal delay-1">Kaviya C</h1>
+      <p class="hero-title reveal delay-2">Backend Developer</p>
+      <p class="hero-tagline reveal delay-3">
+        Building scalable backend systems with Java &amp; Spring Boot.
+        Focused on clean code and real world solutions.
+      </p>
+      <div class="hero-cta reveal delay-4">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact"  class="btn btn-outline">Get In Touch</a>
+
+      </div>
+
+      <div class="hero-socials reveal delay-5">
+        <a href="mailto:ckaviya01@gmail.com"             aria-label="Email"   ><i class="fa fa-envelope"></i></a>
+        <a href="https://www.linkedin.com/in/kaviya-c-386b2729b"  aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/KaviyaC-11"          aria-label="GitHub"  target="_blank"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Who I Am</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+
+          <div class="about-tags">
+            <span>Problem-Solving</span>
+            <span>Self-Driven</span>
+            <span>Detail-Oriented</span>
+          </div> <br>
+
+         <p>
+             I’m an aspiring <strong>backend developer</strong> with a solid foundation in 
+             <strong>Java</strong> and <strong>Spring Boot</strong>. I enjoy building 
+             <strong>REST APIs</strong> and figuring out how to make them simple, reliable, and efficient.
+         </p>
+
+        <p>
+           I’m particularly interested in writing <strong>clean, maintainable code</strong> and understanding how 
+           real-world systems are designed and scaled. I’ve also been exploring 
+           <strong>AI tools</strong> to improve how I build and learn.
+        </p>
+
+        <p>
+            I’m currently pursuing B.E. in Computer Science &amp; Engineering, and I’m looking for opportunities 
+            where I can learn, contribute, and grow as a developer.
+        </p>
+
+        </div>
+        <div class="about-edu">
+          <h3>Education</h3>
+          <div class="edu-card">
+            <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+            <div class="edu-info">
+              <h4>B.E. Computer Science &amp; Engineering</h4>
+              <p>Ganadipathy Tulsi's Jain Engineering College</p>
+              <p>Vellore, Tamil Nadu</p>
+              <div class="edu-meta">
+                <span><i class="far fa-calendar"></i> 2022 – 2026</span>
+                <span><i class="fas fa-star"></i> GPA 8.1</span>
+              </div>
+            </div>
+          </div>
+          <h3>Resume</h3>
+          <div class = "resume">
+          <a href="assets/resume.pdf" target="_blank" class="btn btn-primary">View Resume</a>
+          <a href="assets/resume.pdf" download class="btn btn-outline">Download Resume</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What I Know</span>
+        <h2 class="section-title">Skills</h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <i class="fas fa-code"></i>
+            <h3>Programming Languages</h3>
+          </div>
+          <div class="skill-badges">
+            <span class="badge">Java</span>
+            <span class="badge">SQL </span> 
+            <span class="badge">Python</span>
+            <span class="badge">JavaScript</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <i class="fas fa-server"></i>
+            <h3>Backend Development</h3>
+          </div>
+          <div class="skill-badges">
+            <span class="badge">Spring Boot</span>
+            <span class="badge">REST APIs</span>
+            <span class="badge">JPA / Hibernate</span>
+            <span class="badge">PostgreSQL</span>
+            <span class="badge">JWT Auth</span>
+            <span class="badge">Maven</span>
+
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <i class="fas fa-tools"></i>
+            <h3>Developer Tools And Platform</h3>
+          </div>
+          <div class="skill-badges">
+            <span class="badge">Git</span>
+            <span class="badge">GitHub</span>
+            <span class="badge">Postman</span>
+            <span class="badge">ChatGPT</span>
+            <span class="badge">Claude</span>
+            <span class="badge">Google Cloud Platform</span>
+
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <i class="fas fa-brain"></i>
+            <h3>CS Fundamentals</h3>
+          </div>
+          <div class="skill-badges">
+            <span class="badge">OOP</span>
+            <span class="badge">DSA</span>
+            <span class="badge">DBMS</span>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What I've Built</span>
+        <h2 class="section-title">Projects</h2>
+      </div>
+      <div class="projects-grid">
+
+
+               <!-- Project 1 -->
+        <div class="project-card">
+          <div class="project-num">01</div>
+          <div class="project-body">
+            <h3>FixRoad — Road Issue Reporting And Tracking System</h3>
+            <p class="project-date"><i class="far fa-calendar-alt"></i> Feb 2026 – April 2026</p>
+            <p class="project-desc">
+              A full‑stack system enabling users to report, track, and manage road issues with image
+              and location data. Features JWT auth, role‑based access control, and a hybrid duplicate
+              detection system using weighted similarity scoring (text + geo proximity) — reducing
+              redundant reports significantly.
+            </p>
+            <div class="project-stack">
+              <span>Java</span><span>Spring Boot</span><span>JWT</span>
+              <span>PostgreSQL</span><span>JPA</span><span>Maven</span><span>Chatgpt</span><span>SMTP</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/KaviyaC-11/FixRoad---Road-Issues-Reportiong-and-Tracking-Web-Application" target="_blank" class="proj-link">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- Project 2 -->
+        <div class="project-card">
+          <div class="project-num">02</div>
+          <div class="project-body">
+            <h3>Secure Authentication System</h3>
+            <p class="project-date"><i class="far fa-calendar-alt"></i> Nov 2025 – Dec 2025</p>
+            <p class="project-desc">
+              A secure backend authentication system supporting user registration, login, OTP
+              verification, password reset, and account deletion. Features JWT-based auth with
+              email OTP via SMTP, and RESTful APIs built with security best practices.
+            </p>
+            <div class="project-stack">
+              <span>Java</span><span>Spring Boot</span><span>JWT</span>
+              <span>PostgreSQL</span><span>Maven</span><span>SMTP</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/KaviyaC-11/KaviyaC-11-Secure_Authentication_System_using_Spring_Boot" target="_blank" class="proj-link">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+ 
+        <!-- Project 3 -->
+        <div class="project-card">
+          <div class="project-num">03</div>
+          <div class="project-body">
+            <h3>Movie Recommender System</h3>
+            <p class="project-date"><i class="far fa-calendar-alt"></i> July 2025 - August 2025</p>
+            <p class="project-desc">
+              Engineered a movie recommendation system preprocessing 1M+ ratings and 65K+ movies.
+              Reduced dataset size by 95% using targeted filtering while preserving analytical
+              insights. Implemented Pearson similarity‑based recommendations with rating thresholds
+              and an interactive Streamlit dashboard with custom CSS visualisations.
+            </p>
+            <div class="project-stack">
+              <span>Python</span><span>Pandas</span><span>NumPy</span>
+              <span>Streamlit</span><span>Jupyter</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/KaviyaC-11/Personalized_Movie_Recommender" target="_blank" class="proj-link">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Let's Connect</span>
+        <h2 class="section-title">Get In Touch</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-text">
+          <p>
+            I'm actively looking for backend developer roles and internships. Whether you have a
+            project in mind, a question, or just want to say hello — my inbox is always open.<br>
+            Available for work in Chennai, Bangalore and Vellore.
+          </p>
+            
+          <div class="contact-items">
+            <a href="mailto:ckaviya01@gmail.com" class="contact-item">
+              <i class="fa fa-envelope"></i>
+              <span>ckaviya01@gmail.com</span>
+            </a>
+            <a href="https://www.linkedin.com/in/kaviya-c-386b2729b" target="_blank" class="contact-item">
+              <i class="fab fa-linkedin-in"></i>
+              <span>linkedin.com/in/kaviya-c-386B</span>
+            </a>
+            <a href="https://github.com/KaviyaC-11" target="_blank" class="contact-item">
+              <i class="fab fa-github"></i>
+              <span>github.com/KaviyaC-11</span>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            Send Message <i class="fas fa-paper-plane"></i>
+          </button>
+          <p class="form-note" id="formNote"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+      <div class="footer-socials">
+        <a href="mailto:ckaviya01@gmail.com"             aria-label="Email"   ><i class="fa fa-envelope"></i></a>
+        <a href="https://www.linkedin.com/in/kaviya-c-386b2729b"  aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/KaviyaC-11"          aria-label="GitHub"  target="_blank"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+  <script src="script.js"></script>
+</body>
+</html>
